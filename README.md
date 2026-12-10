@@ -1,4 +1,4 @@
-# Completion
+# vimwok-completion
 
 Completion for attached language servers, paths and the current buffer.
 
@@ -6,7 +6,7 @@ Completion for attached language servers, paths and the current buffer.
 require("nvim_completion").setup()
 ```
 
-Requires nvim-editor-core, nvim-cmp, cmp-nvim-lsp, cmp-buffer and cmp-path. The provider uses the native snippet engine.
+Requires vimwok-editor-core, nvim-cmp, cmp-nvim-lsp, cmp-buffer and cmp-path. The provider uses the native snippet engine.
 
 <!-- package-keys -->
 ## Developer profile shortcuts
